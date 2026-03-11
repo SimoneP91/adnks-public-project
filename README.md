@@ -20,7 +20,7 @@ Applicazione web PHP per la gestione completa di eventi e iscrizioni utenti, con
 
 ### 1. Clona il Repository
 ```bash
-git clone https://github.com/Tiburon07/adnks.git
+git clone https://github.com/SimoneP91/adnks-public-project.git
 cd adnks
 ```
 
