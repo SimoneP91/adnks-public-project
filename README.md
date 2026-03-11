@@ -213,9 +213,8 @@ sudo certbot certificates
 
 ## 👤 Autore
 
-**Tiburon07**
-📧 t.iordache@outlook.it
-🌐 https://adnks.site
+**SimoneP91**
+📧 sponte91@gmail.com
 
 ## 📄 Licenza
 

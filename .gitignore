@@ -1,3 +1,5 @@
 .env
 AGENTS.md
 .vscode
+src/lib/PhpSpreadsheet
+
